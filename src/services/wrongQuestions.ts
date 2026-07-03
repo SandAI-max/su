@@ -1,3 +1,5 @@
+import { getUserScopedKey } from './settingsService';
+
 export interface WrongQuestion {
   id: string;
   question: string;
@@ -7,11 +9,13 @@ export interface WrongQuestion {
   time: string;
 }
 
-const STORAGE_KEY = 'tutor_wrong_questions';
+const STORAGE_BASE_KEY = 'tutor_wrong_questions';
+
+function key() { return getUserScopedKey(STORAGE_BASE_KEY); }
 
 export function getWrongQuestions(): WrongQuestion[] {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(key());
     return raw ? JSON.parse(raw) : [];
   } catch {
     return [];
@@ -21,14 +25,14 @@ export function getWrongQuestions(): WrongQuestion[] {
 export function saveWrongQuestion(item: WrongQuestion): void {
   const questions = getWrongQuestions();
   questions.unshift(item);
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(questions));
+  localStorage.setItem(key(), JSON.stringify(questions));
 }
 
 export function deleteWrongQuestion(id: string): void {
   const questions = getWrongQuestions().filter(q => q.id !== id);
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(questions));
+  localStorage.setItem(key(), JSON.stringify(questions));
 }
 
 export function clearWrongQuestions(): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify([]));
+  localStorage.setItem(key(), JSON.stringify([]));
 }

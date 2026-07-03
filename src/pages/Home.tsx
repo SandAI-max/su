@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Calculator, Send, ImagePlus, Trash2, History, Archive, BookOpen, Code, Brain, Grid3X3, Loader2, MessageCircle, Bookmark, X } from 'lucide-react';
 import { chatWithDeepSeek, analyzeImageWithDeepSeek, ChatMessage } from '@/src/services/deepseek';
 import { saveWrongQuestion } from '@/src/services/wrongQuestions';
+import { getUserScopedKey } from '@/src/services/settingsService';
 import MessageContent from '@/src/components/MessageContent';
 
 const agents = {
@@ -62,10 +63,14 @@ function formatBeijingTime(): string {
 
 type AgentKey = 'math' | 'python' | 'torch' | 'matrix';
 
-const STORAGE_KEY_CONVS = 'tutor_conversations';
-const STORAGE_KEY_ACTIVE = 'tutor_active_ids';
-const STORAGE_KEY_SAVED = 'tutor_saved_to_wrong';
-const STORAGE_KEY_DISMISSED = 'tutor_dismissed_actions';
+function getStorageKey(base: string): string {
+  return getUserScopedKey(base);
+}
+
+const STORAGE_BASE_CONVS = 'tutor_conversations';
+const STORAGE_BASE_ACTIVE = 'tutor_active_ids';
+const STORAGE_BASE_SAVED = 'tutor_saved_to_wrong';
+const STORAGE_BASE_DISMISSED = 'tutor_dismissed_actions';
 
 function loadFromStorage<T>(key: string, fallback: T): T {
   try {
@@ -80,22 +85,22 @@ export default function Home({ onNavigate, activeAgent = 'math' }: { onNavigate?
   const agent = agents[activeAgent];
 
   const [allConversations, setAllConversations] = useState<Record<AgentKey, Conversation[]>>(() =>
-    loadFromStorage<Record<AgentKey, Conversation[]>>(STORAGE_KEY_CONVS, {
+    loadFromStorage<Record<AgentKey, Conversation[]>>(getStorageKey(STORAGE_BASE_CONVS), {
       math: [], python: [], torch: [], matrix: [],
     })
   );
   const [allActiveIds, setAllActiveIds] = useState<Record<AgentKey, string | null>>(() =>
-    loadFromStorage<Record<AgentKey, string | null>>(STORAGE_KEY_ACTIVE, {
+    loadFromStorage<Record<AgentKey, string | null>>(getStorageKey(STORAGE_BASE_ACTIVE), {
       math: null, python: null, torch: null, matrix: null,
     })
   );
   const [inputValue, setInputValue] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [savedToWrong, setSavedToWrong] = useState<Set<string>>(() =>
-    new Set(loadFromStorage<string[]>(STORAGE_KEY_SAVED, []))
+    new Set(loadFromStorage<string[]>(getStorageKey(STORAGE_BASE_SAVED), []))
   );
   const [dismissedActions, setDismissedActions] = useState<Set<string>>(() =>
-    new Set(loadFromStorage<string[]>(STORAGE_KEY_DISMISSED, []))
+    new Set(loadFromStorage<string[]>(getStorageKey(STORAGE_BASE_DISMISSED), []))
   );
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -106,19 +111,19 @@ export default function Home({ onNavigate, activeAgent = 'math' }: { onNavigate?
 
   // Persist to localStorage
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY_CONVS, JSON.stringify(allConversations));
+    localStorage.setItem(getStorageKey(STORAGE_BASE_CONVS), JSON.stringify(allConversations));
   }, [allConversations]);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY_ACTIVE, JSON.stringify(allActiveIds));
+    localStorage.setItem(getStorageKey(STORAGE_BASE_ACTIVE), JSON.stringify(allActiveIds));
   }, [allActiveIds]);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY_SAVED, JSON.stringify([...savedToWrong]));
+    localStorage.setItem(getStorageKey(STORAGE_BASE_SAVED), JSON.stringify([...savedToWrong]));
   }, [savedToWrong]);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY_DISMISSED, JSON.stringify([...dismissedActions]));
+    localStorage.setItem(getStorageKey(STORAGE_BASE_DISMISSED), JSON.stringify([...dismissedActions]));
   }, [dismissedActions]);
 
   const conversations = allConversations[activeAgent];

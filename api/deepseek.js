@@ -11,7 +11,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const DOUBAO_API_KEY = 'ark-ecf9c33a-d1b3-4592-ab71-1b5b76e934cc-90d0d';
+  const DOUBAO_API_KEY = process.env.DOUBAO_API_KEY || '';
   const DOUBAO_API_URL = 'https://ark.cn-beijing.volces.com/api/v3/responses';
 
   try {

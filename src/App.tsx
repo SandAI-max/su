@@ -21,7 +21,7 @@ import {
   Check,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
-import { getUserDisplayName, getUserAvatar, clearCurrentUserPhone } from '@/src/services/settingsService';
+import { getUserDisplayName, getUserAvatar, clearCurrentUserPhone, getUserScopedKey } from '@/src/services/settingsService';
 import { getNotifications, getUnreadCount, markAllRead, markRead, type AppNotification } from '@/src/services/notificationService';
 
 // Pages
@@ -111,7 +111,7 @@ export default function App() {
     setUserName(getUserDisplayName());
     setUserAvatar(getUserAvatar());
     // 清除上次的活跃对话，确保登录后展示新对话框
-    localStorage.removeItem('tutor_active_ids');
+    localStorage.removeItem(getUserScopedKey('tutor_active_ids'));
     setActiveAgent('math');
     setCurrentPage('home');
   };

@@ -383,7 +383,6 @@ export default function Login({ onLogin, onNavigate }: { onLogin: () => void, on
           <a href="#" className="hover:text-white transition-colors">服务条款</a>
           <button 
             onClick={() => {
-              onLogin();
               onNavigate?.('help');
             }}
             className="hover:text-white transition-colors"

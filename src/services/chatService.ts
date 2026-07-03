@@ -1,4 +1,5 @@
 import { notifyNewMessage } from './notificationService';
+import { getUserScopedKey } from './settingsService';
 
 export interface ChatMessage {
   id: string;
@@ -9,7 +10,9 @@ export interface ChatMessage {
   timestamp: string;
 }
 
-const STORAGE_KEY = 'tutor_chat_messages';
+const STORAGE_BASE_KEY = 'tutor_chat_messages';
+
+function storageKey() { return getUserScopedKey(STORAGE_BASE_KEY); }
 
 function generateId(): string {
   return Date.now().toString(36) + Math.random().toString(36).substring(2, 9);
@@ -34,7 +37,7 @@ function getChatKey(userA: string, userB: string): string {
 
 function getAllMessages(): Record<string, ChatMessage[]> {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(storageKey());
     return raw ? JSON.parse(raw) : {};
   } catch {
     return {};
@@ -42,7 +45,7 @@ function getAllMessages(): Record<string, ChatMessage[]> {
 }
 
 function saveAllMessages(data: Record<string, ChatMessage[]>): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  localStorage.setItem(storageKey(), JSON.stringify(data));
 }
 
 export function getMessages(userA: string, userB: string): ChatMessage[] {

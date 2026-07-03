@@ -1,4 +1,5 @@
 import { addNotification } from './notificationService';
+import { getUserScopedKey } from './settingsService';
 
 export interface FriendRequest {
   id: string;
@@ -16,8 +17,11 @@ export interface Friend {
   addedAt: string;
 }
 
-const REQUESTS_KEY = 'tutor_friend_requests';
-const FRIENDS_KEY = 'tutor_friends';
+const REQUESTS_BASE_KEY = 'tutor_friend_requests';
+const FRIENDS_BASE_KEY = 'tutor_friends';
+
+function requestsKey() { return getUserScopedKey(REQUESTS_BASE_KEY); }
+function friendsKey() { return getUserScopedKey(FRIENDS_BASE_KEY); }
 
 /** 可添加的预设用户（模拟其他同学） */
 export const AVAILABLE_USERS = [
@@ -49,7 +53,7 @@ function getBeijingTime(): string {
 
 function getRequests(): FriendRequest[] {
   try {
-    const raw = localStorage.getItem(REQUESTS_KEY);
+    const raw = localStorage.getItem(requestsKey());
     return raw ? JSON.parse(raw) : [];
   } catch {
     return [];
@@ -57,12 +61,12 @@ function getRequests(): FriendRequest[] {
 }
 
 function saveRequests(requests: FriendRequest[]): void {
-  localStorage.setItem(REQUESTS_KEY, JSON.stringify(requests));
+  localStorage.setItem(requestsKey(), JSON.stringify(requests));
 }
 
 export function getFriends(): Friend[] {
   try {
-    const raw = localStorage.getItem(FRIENDS_KEY);
+    const raw = localStorage.getItem(friendsKey());
     return raw ? JSON.parse(raw) : [];
   } catch {
     return [];
@@ -70,7 +74,7 @@ export function getFriends(): Friend[] {
 }
 
 function saveFriends(friends: Friend[]): void {
-  localStorage.setItem(FRIENDS_KEY, JSON.stringify(friends));
+  localStorage.setItem(friendsKey(), JSON.stringify(friends));
 }
 
 /** 发送好友申请 */

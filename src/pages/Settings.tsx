@@ -30,7 +30,7 @@ const AGENTS = [
 ];
 
 const DEFAULT_SETTINGS: UserSettings = {
-  nickname: '学习之星Mimi',
+  nickname: '学习之星',
   signature: '',
   avatar: 'https://picsum.photos/seed/user/200/200',
   preferredAgent: 'math',
@@ -38,7 +38,7 @@ const DEFAULT_SETTINGS: UserSettings = {
   pushEnabled: true,
   darkMode: false,
   fontSize: 16,
-  email: 'm***@example.com',
+  email: '',
   uid: '',
 };
 

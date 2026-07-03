@@ -2,16 +2,16 @@ export const videoBackgroundConfig = {
   // 登录页面视频背景配置
   login: {
     // 8K视频地址
-    src8k: './public/videos/4月13日.mp4', 
+    src8k: import.meta.env.BASE_URL + 'videos/4月13日.mp4', 
     
     // 4K视频地址
-    src4k: './public/videos/4月13日.mp4', 
+    src4k: import.meta.env.BASE_URL + 'videos/4月13日.mp4', 
     
     // 2K视频地址
-    src2k: './public/videos/4月13日.mp4', 
+    src2k: import.meta.env.BASE_URL + 'videos/4月13日.mp4', 
     
     // 默认视频地址
-    default: './public/videos/4月13日.mp4', 
+    default: import.meta.env.BASE_URL + 'videos/4月13日.mp4', 
     
     // 占位图地址
     placeholder: '',

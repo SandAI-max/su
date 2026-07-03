@@ -1,3 +1,5 @@
+import { getUserScopedKey } from './settingsService';
+
 export interface AppNotification {
   id: string;
   type: 'post_like' | 'comment_like' | 'new_comment' | 'friend_request' | 'friend_accept' | 'new_message';
@@ -9,7 +11,9 @@ export interface AppNotification {
   read: boolean;
 }
 
-const STORAGE_KEY = 'tutor_notifications';
+const STORAGE_BASE_KEY = 'tutor_notifications';
+
+function storageKey() { return getUserScopedKey(STORAGE_BASE_KEY); }
 
 function generateId(): string {
   return Date.now().toString(36) + Math.random().toString(36).substring(2, 9);
@@ -30,7 +34,7 @@ function getBeijingTime(): string {
 
 export function getNotifications(): AppNotification[] {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(storageKey());
     return raw ? JSON.parse(raw) : [];
   } catch {
     return [];
@@ -38,7 +42,7 @@ export function getNotifications(): AppNotification[] {
 }
 
 function saveNotifications(notifications: AppNotification[]): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(notifications));
+  localStorage.setItem(storageKey(), JSON.stringify(notifications));
 }
 
 export function getUnreadCount(): number {
@@ -76,7 +80,7 @@ export function markRead(notificationId: string): void {
 }
 
 export function clearNotifications(): void {
-  localStorage.removeItem(STORAGE_KEY);
+  localStorage.removeItem(storageKey());
 }
 
 /**

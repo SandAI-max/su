@@ -1,4 +1,5 @@
-const DOUBAO_API_KEY = 'ark-ecf9c33a-d1b3-4592-ab71-1b5b76e934cc-90d0d';
+// 豆包 API Key 通过环境变量 VITE_DOUBAO_API_KEY 注入（Vite 构建时替换）
+const DOUBAO_API_KEY = import.meta.env.VITE_DOUBAO_API_KEY || '';
 // 开发环境走 Vite proxy，生产环境直连豆包 API
 const DOUBAO_API_URL = import.meta.env.DEV
   ? '/api/deepseek/responses'

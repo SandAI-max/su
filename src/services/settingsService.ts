@@ -143,3 +143,12 @@ export function getUserDisplayName(): string {
 export function getUserAvatar(): string {
   return getSettings().avatar || DEFAULT_SETTINGS.avatar;
 }
+
+/** 获取按用户隔离的 localStorage key（未登录时降级为全局 key） */
+export function getUserScopedKey(baseKey: string): string {
+  const phone = getCurrentUserPhone();
+  if (phone) {
+    return `${baseKey}_${phone}`;
+  }
+  return baseKey;
+}
