@@ -1,0 +1,362 @@
+[
+  {
+    "id": "simple_001",
+    "difficulty": "simple",
+    "doc_name": "sample.md",
+    "question": "数据库响应变慢应该怎么排查？",
+    "answer": "当数据库响应变慢时，请按以下步骤排查：1. 检查慢查询日志；2. 查看 CPU 和内存使用率；3. 检查连接数是否过高；4. 考虑索引优化。",
+    "relevant_chunks": ["chunk_0000"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_002",
+    "difficulty": "simple",
+    "doc_name": "sample.md",
+    "question": "服务启动失败怎么办？",
+    "answer": "检查配置文件和环境变量是否正确。",
+    "relevant_chunks": ["chunk_0000"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_003",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "本制度的适用范围是什么？",
+    "answer": "本制度适用于公司全体大模型应用开发工程师，含正式员工、试用期员工、临时借调人员、项目合作人员，无论岗位级别、入职时长或工作地点，均须严格遵守。",
+    "relevant_chunks": ["chunk_0001"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_004",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "公司的标准工时是多少？",
+    "answer": "每日不超过 8 小时，每周不超过 40 小时。",
+    "relevant_chunks": ["chunk_0003"],
+    "forbidden_phrases": ["每周超过40小时", "每日超过8小时"],
+    "tolerance": null
+  },
+  {
+    "id": "simple_005",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "工作日加班工资怎么计算？",
+    "answer": "工作日加班按 150% 计算加班工资。",
+    "relevant_chunks": ["chunk_0003"],
+    "forbidden_phrases": ["200%", "300%"],
+    "tolerance": null
+  },
+  {
+    "id": "simple_006",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "公司为员工缴纳哪些社会保险？",
+    "answer": "公司需为员工缴纳五险一金，包括养老、医疗、失业、工伤、生育保险及住房公积金。",
+    "relevant_chunks": ["chunk_0004"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_007",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "带薪年假的天数怎么计算？",
+    "answer": "连续工作满 1 年，年假 5 天；满 10 年，年假 10 天；满 20 年，年假 15 天。",
+    "relevant_chunks": ["chunk_0004"],
+    "forbidden_phrases": ["工作满半年", "工作满3年"],
+    "tolerance": null
+  },
+  {
+    "id": "simple_008",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "迟到怎么处罚？",
+    "answer": "迟到不超过 30 分钟，每次扣 1 小时工资；迟到超过 30 分钟但不超过 2 小时，按旷工半天处理。月累计迟到超过 3 次，取消当月全勤奖。",
+    "relevant_chunks": ["chunk_0005"],
+    "forbidden_phrases": ["直接开除", "每次扣半天工资", "罚款200元"],
+    "tolerance": null
+  },
+  {
+    "id": "simple_009",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "员工试用期的薪资怎么规定？",
+    "answer": "试用期薪资为转正薪资的 80%，试用期不超过 6 个月。",
+    "relevant_chunks": ["chunk_0008"],
+    "forbidden_phrases": ["70%", "90%", "试用期1年"],
+    "tolerance": null
+  },
+  {
+    "id": "simple_010",
+    "difficulty": "simple",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "绩效考核的维度有哪些？各占多少权重？",
+    "answer": "考核维度包括：任务完成度 40%、技术创新 30%、团队协作 20%、工作态度 10%。",
+    "relevant_chunks": ["chunk_0009"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_011",
+    "difficulty": "simple",
+    "doc_name": "故障处理手册.pdf",
+    "question": "什么是数据库死锁？",
+    "answer": "数据库死锁是数据库管理系统在处理并发事务时可能出现的现象，指的是两个或多个事务在等待对方释放锁时都处于等待状态，从而导致所有事务都无法继续执行下去，形成一个死循环。",
+    "relevant_chunks": ["chunk_0018"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_012",
+    "difficulty": "simple",
+    "doc_name": "故障处理手册.pdf",
+    "question": "在 MySQL 中如何查看死锁信息？",
+    "answer": "在 MySQL 中，可以使用 SHOW ENGINE INNODB STATUS 命令来查看事务的详细信息，包括是否有死锁发生。",
+    "relevant_chunks": ["chunk_0019"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_013",
+    "difficulty": "simple",
+    "doc_name": "故障处理手册.pdf",
+    "question": "服务宕机的常见原因有哪些？",
+    "answer": "服务宕机的常见原因包括：代码错误（如逻辑错误、内存泄漏、空指针异常）、资源耗尽（CPU、内存、磁盘空间、网络带宽被耗尽）、外部攻击（如 DDoS 攻击、SQL 注入攻击）。",
+    "relevant_chunks": ["chunk_0020", "chunk_0021"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_014",
+    "difficulty": "simple",
+    "doc_name": "故障处理手册.pdf",
+    "question": "网络故障排查的整体思路是什么？",
+    "answer": "总体思路是先检查物理链路和设备是否正常，再检查网络设备的配置。首先确认网络或相关设备是否出现人为变更，然后检查物理链路包括网线、光纤是否连接正常，设备指示灯是否正常。如果物理链路和设备没有异常，再检查 IP 地址、子网掩码、默认网关等配置是否正确。",
+    "relevant_chunks": ["chunk_0022", "chunk_0023"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "simple_015",
+    "difficulty": "simple",
+    "doc_name": "故障处理手册.pdf",
+    "question": "故障升级机制一般分为哪几个等级？",
+    "answer": "通常可分为一般故障、严重故障和重大故障三个等级。一般故障对系统运行影响较小，可由一线运维人员处理；严重故障对系统运行造成较大影响，需要多个部门协作处理；重大故障则可能导致业务中断，需要公司高层介入协调。",
+    "relevant_chunks": ["chunk_0033", "chunk_0034"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "medium_001",
+    "difficulty": "medium",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "公司的加班补偿政策是怎样的？",
+    "answer": "加班补偿优先安排调休，调休有效期为 3 个月，过期未休按 1.5 倍工资结算。无法调休的，按法定标准支付加班费：工作日加班按 150% 计，休息日按 200% 计。每月加班总时长不得超过 36 小时，连续加班超过 3 天需安排至少 1 天强制休息。",
+    "relevant_chunks": ["chunk_0005", "chunk_0006"],
+    "forbidden_phrases": ["无限期调休", "加班费每月结算"],
+    "tolerance": null
+  },
+  {
+    "id": "medium_002",
+    "difficulty": "medium",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "公司的薪资结构由哪些部分组成？",
+    "answer": "薪资结构由基本工资（占 60%-70%）、绩效奖金（季度奖 20%-30% 和年终奖 1-3 月工资）以及补贴与福利组成。补贴包括交通补贴 1000-2000 元/月、餐饮补贴 400 元/月、住房补贴 3000-5000 元/月、通讯补贴 500 元/月。另外还有项目奖金、技术突破奖等特殊奖励。",
+    "relevant_chunks": ["chunk_0006", "chunk_0007"],
+    "forbidden_phrases": ["基本工资占50%"],
+    "tolerance": null
+  },
+  {
+    "id": "medium_003",
+    "difficulty": "medium",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "公司的福利体系包括哪些方面？",
+    "answer": "福利体系包括：1. 健康关怀：年度免费体检、EAP 心理咨询服务、健身房/兴趣社团支持；2. 节日福利：春节、中秋节发放礼品或购物卡（价值 1000 元/节）；3. 家庭关怀：子女教育补贴（1000 元/年）、员工家属日、婚育贺金（1000 元/项）；4. 长期激励：骨干员工可参与股权激励计划。",
+    "relevant_chunks": ["chunk_0008"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "medium_004",
+    "difficulty": "medium",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "员工晋升的双通道是什么？晋升条件有哪些？",
+    "answer": "双通道发展：技术路线为工程师 → 高级工程师 → 资深工程师 → 技术专家 → 首席科学家；管理路线为工程师 → 项目组长 → 技术主管 → 部门经理 → 总监。晋升条件包括：技术能力通过内部认证考试（L1-L5 级），近 2 年绩效至少 1 次 A 且无 C 级记录，以及具备跨团队协作经验和人才培养案例。",
+    "relevant_chunks": ["chunk_0010", "chunk_0011"],
+    "forbidden_phrases": ["晋升只看绩效"],
+    "tolerance": null
+  },
+  {
+    "id": "medium_005",
+    "difficulty": "medium",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "员工对考核结果有异议怎么办？",
+    "answer": "员工对考核结果有异议的，需在 5 个工作日内提交《申诉表》，由技术委员会复核，10 个工作日内反馈结果。如果是对考核、奖惩、薪资等其他问题存在异议，可先向直属上级提出初步沟通，若未解决再向人力资源部提交书面申诉，人力资源部在 5 个工作日内组织调查并回复，最终仲裁由技术委员会与 HR 联合裁决。",
+    "relevant_chunks": ["chunk_0009", "chunk_0012"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "medium_006",
+    "difficulty": "medium",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "公司的保密义务有哪些具体要求？",
+    "answer": "保密范围包括技术文档、模型参数、客户数据、项目方案等。保密措施包括：签署《保密协议》，离职后 2 年内仍需履行；数据访问权限分级管理，敏感数据需审批；离职时需移交所有代码、文档及设备。违反保密协议导致公司损失的，追究法律责任并赔偿。",
+    "relevant_chunks": ["chunk_0009", "chunk_0010"],
+    "forbidden_phrases": ["离职后保密义务立即解除", "保密协议只有在职期间有效"],
+    "tolerance": null
+  },
+  {
+    "id": "medium_007",
+    "difficulty": "medium",
+    "doc_name": "故障处理手册.pdf",
+    "question": "如何诊断和处理数据库死锁？",
+    "answer": "诊断方法：可通过查看数据库性能监控工具，在 MySQL 中使用 SHOW ENGINE INNODB STATUS 命令，在 SQL Server 中使用 sys.dm_tran_locks 视图，或查看数据库错误日志。处理方法：杀死死锁进程（数据库自动回滚或手动 KILL 会话）、优化事务设计减少锁持有时间、合理设置锁等待超时时间。",
+    "relevant_chunks": ["chunk_0018", "chunk_0019"],
+    "forbidden_phrases": ["重启数据库", "重新安装数据库"],
+    "tolerance": null
+  },
+  {
+    "id": "medium_008",
+    "difficulty": "medium",
+    "doc_name": "故障处理手册.pdf",
+    "question": "当服务宕机时，应该按什么步骤恢复？",
+    "answer": "恢复步骤：1. 检查服务运行状态，通过 ps、top 等命令查看进程是否存在；2. 查看服务日志文件定位宕机原因；3. 如果是代码错误导致的，修复代码问题并重新编译部署；4. 如果是资源耗尽，根据情况优化性能、增加配置或减少内存泄漏；5. 如果是外部攻击，加强安全防护如部署防火墙、入侵检测系统；6. 必要时启动备用服务保证连续性。",
+    "relevant_chunks": ["chunk_0020", "chunk_0021", "chunk_0022"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "medium_009",
+    "difficulty": "medium",
+    "doc_name": "故障处理手册.pdf",
+    "question": "网络故障排查时可以使用哪些工具？各有什么作用？",
+    "answer": "常用工具包括：ping 命令用于测试网络连通性，判断数据包能否正常发送和接收；traceroute 命令用于确定数据包经过的路径，分析各节点的延迟和丢包情况来定位故障环节。此外还有网络监控工具可实时监测网络状态。",
+    "relevant_chunks": ["chunk_0023"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "medium_010",
+    "difficulty": "medium",
+    "doc_name": "故障处理手册.pdf",
+    "question": "系统监控工具有哪些？分别有什么特点？",
+    "answer": "常用监控工具包括：top 命令可实时显示进程资源占用情况；Nagios 是开源网络监控系统，支持自定义监控和报警；Zabbix 是分布式监控系统，可自动发现设备并监控多种指标；Cacti 基于 SNMP 协议，图形化展示网络流量；Prometheus 采用时间序列数据库，支持自定义监控和报警；Ganglia 适用于大规模集群环境监控。",
+    "relevant_chunks": ["chunk_0026", "chunk_0027"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "medium_011",
+    "difficulty": "medium",
+    "doc_name": "故障处理手册.pdf",
+    "question": "硬件故障有哪些检测方法和恢复措施？",
+    "answer": "检测方法：观察法（查看服务器指示灯是否正常）、听诊法（听硬盘异响、风扇噪音）、使用硬件检测工具（硬盘检测工具检查坏道、内存检测工具检查内存条）。恢复措施：磁盘损坏可尝试数据恢复软件或从备份恢复；电源故障检查电源线或更换电源；内存故障重新插拔或更换内存条；CPU 过热清理散热器灰尘或更换散热风扇。",
+    "relevant_chunks": ["chunk_0024", "chunk_0025"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "multi_hop_001",
+    "difficulty": "multi_hop",
+    "doc_name": "公司内部大模型应用开发工程师规章制度.pdf",
+    "question": "高级工程师的年薪大概在什么范围？",
+    "answer": "高级工程师的月基本工资为 25,000-40,000 元，加上绩效奖金和年终奖等，年薪大致在 25,000×12×1.2 ∼ 40,000×12×1.5 即约 36 万 ∼ 72 万之间，具体取决于绩效等级和年终奖倍数。",
+    "relevant_chunks": ["chunk_0006", "chunk_0007"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "multi_hop_002",
+    "difficulty": "multi_hop",
+    "doc_name": "故障处理手册.pdf",
+    "question": "如果一台服务器 CPU 长时间 100% 导致服务无法响应，最可能的原因有哪些？应该从哪些维度排查？",
+    "answer": "最可能的原因包括：高并发场景下服务并发处理能力不足导致 CPU 资源耗尽，或者存在内存泄漏等代码问题导致资源被持续消耗。排查维度：使用 top 命令查看 CPU 占用最高的进程；查看服务日志是否有错误信息或异常堆栈；检查是否有外部攻击如 DDoS 导致大量无效请求。",
+    "relevant_chunks": ["chunk_0021", "chunk_0022", "chunk_0026"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "multi_hop_003",
+    "difficulty": "multi_hop",
+    "doc_name": "故障处理手册.pdf",
+    "question": "日志分析工具有哪些？如果系统出现故障，应该优先使用哪个工具来快速定位问题？",
+    "answer": "日志分析工具包括 ELK Stack（Elasticsearch + Logstash + Kibana）、Graylog、Loki、Splunk 等。ELK Stack 功能最全面，适合深度分析；Loki 更轻量级，能根据标签快速定位日志；Splunk 具备智能搜索和自动识别异常模式的能力。对于快速定位问题，推荐使用 ELK Stack 或 Loki，前者功能丰富，后者启动更快。",
+    "relevant_chunks": ["chunk_0028", "chunk_0029"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "multi_hop_004",
+    "difficulty": "multi_hop",
+    "doc_name": "故障处理手册.pdf",
+    "question": "应急响应团队的组织架构是怎样的？各个层级的职责分别是什么？",
+    "answer": "应急响应团队分为指挥层、执行层和支持层。指挥层由应急响应总指挥和副总指挥组成，负责全面统筹和决策；执行层包括故障排查组（定位故障原因）、故障处理组（制定并实施处理方案）、信息联络组（负责信息沟通传递）；支持层由技术支持组（提供技术咨询和资料）和后勤保障组（提供物资和设备保障）组成。",
+    "relevant_chunks": ["chunk_0031", "chunk_0032", "chunk_0033"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "multi_hop_005",
+    "difficulty": "multi_hop",
+    "doc_name": "故障处理手册.pdf",
+    "question": "发生重大故障时，应该按照什么流程进行升级和通报？",
+    "answer": "重大故障需立即启动应急响应流程，成立故障处理小组，由应急响应总指挥统筹协调。立即通过电话、短信、邮件等多种方式向相关部门和人员通报故障情况，包括故障现象、影响范围、预计处理时间。在故障处理过程中定期更新处理进展。同时需向公司外部相关单位和用户通报，说明故障情况、已采取的措施和预计恢复时间，保持信息透明。",
+    "relevant_chunks": ["chunk_0034", "chunk_0035"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "multi_hop_006",
+    "difficulty": "multi_hop",
+    "doc_name": "故障处理手册.pdf",
+    "question": "如何保证故障处理手册的内容准确性和时效性？",
+    "answer": "准确性保证：通过实际操作验证流程可行性、开展同行评审、利用自动化测试工具测试命令和脚本、定期进行内容审核确保与系统环境匹配。时效性保证：建立规范的更新流程，系统环境变化或技术更新时提交更新申请；实行版本控制机制（主版本号.次版本号.修订号），保留每个版本的更新记录；指定专人负责版本管理。",
+    "relevant_chunks": ["chunk_0037", "chunk_0038", "chunk_0039"],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "negative_001",
+    "difficulty": "negative",
+    "doc_name": null,
+    "question": "公司的股票代码是多少？",
+    "answer": "未找到相关文档，无法回答该问题。",
+    "relevant_chunks": [],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "negative_002",
+    "difficulty": "negative",
+    "doc_name": null,
+    "question": "公司的 CEO 是谁？",
+    "answer": "未找到相关文档，无法回答该问题。",
+    "relevant_chunks": [],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "negative_003",
+    "difficulty": "negative",
+    "doc_name": null,
+    "question": "公司办公地址在哪里？",
+    "answer": "未找到相关文档，无法回答该问题。",
+    "relevant_chunks": [],
+    "forbidden_phrases": [],
+    "tolerance": null
+  },
+  {
+    "id": "negative_004",
+    "difficulty": "negative",
+    "doc_name": null,
+    "question": "员工持股计划的锁定期是多久？",
+    "answer": "未找到相关文档，无法回答该问题。",
+    "relevant_chunks": [],
+    "forbidden_phrases": [],
+    "tolerance": null
+  }
+]

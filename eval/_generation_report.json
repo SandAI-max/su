@@ -1,0 +1,200 @@
+{
+  "faithfulness": 0.1628,
+  "answer_relevancy": 0.0,
+  "total": 32,
+  "note": "LLM 直接评估（DeepSeek judge），非 RAGAS 标准指标，仅供参考",
+  "predictions": [
+    {
+      "question": "数据库响应变慢应该怎么排查？",
+      "difficulty": "simple",
+      "answer_len": 1513,
+      "has_context": true
+    },
+    {
+      "question": "服务启动失败怎么办？",
+      "difficulty": "simple",
+      "answer_len": 1750,
+      "has_context": true
+    },
+    {
+      "question": "本制度的适用范围是什么？",
+      "difficulty": "simple",
+      "answer_len": 420,
+      "has_context": true
+    },
+    {
+      "question": "公司的标准工时是多少？",
+      "difficulty": "simple",
+      "answer_len": 493,
+      "has_context": true
+    },
+    {
+      "question": "工作日加班工资怎么计算？",
+      "difficulty": "simple",
+      "answer_len": 805,
+      "has_context": false
+    },
+    {
+      "question": "公司为员工缴纳哪些社会保险？",
+      "difficulty": "simple",
+      "answer_len": 630,
+      "has_context": false
+    },
+    {
+      "question": "带薪年假的天数怎么计算？",
+      "difficulty": "simple",
+      "answer_len": 925,
+      "has_context": false
+    },
+    {
+      "question": "迟到怎么处罚？",
+      "difficulty": "simple",
+      "answer_len": 737,
+      "has_context": true
+    },
+    {
+      "question": "员工试用期的薪资怎么规定？",
+      "difficulty": "simple",
+      "answer_len": 738,
+      "has_context": false
+    },
+    {
+      "question": "绩效考核的维度有哪些？各占多少权重？",
+      "difficulty": "simple",
+      "answer_len": 1183,
+      "has_context": false
+    },
+    {
+      "question": "什么是数据库死锁？",
+      "difficulty": "simple",
+      "answer_len": 1797,
+      "has_context": false
+    },
+    {
+      "question": "在 MySQL 中如何查看死锁信息？",
+      "difficulty": "simple",
+      "answer_len": 3000,
+      "has_context": true
+    },
+    {
+      "question": "服务宕机的常见原因有哪些？",
+      "difficulty": "simple",
+      "answer_len": 2554,
+      "has_context": true
+    },
+    {
+      "question": "网络故障排查的整体思路是什么？",
+      "difficulty": "simple",
+      "answer_len": 3000,
+      "has_context": false
+    },
+    {
+      "question": "故障升级机制一般分为哪几个等级？",
+      "difficulty": "simple",
+      "answer_len": 2787,
+      "has_context": false
+    },
+    {
+      "question": "公司的加班补偿政策是怎样的？",
+      "difficulty": "medium",
+      "answer_len": 1318,
+      "has_context": true
+    },
+    {
+      "question": "公司的薪资结构由哪些部分组成？",
+      "difficulty": "medium",
+      "answer_len": 1878,
+      "has_context": true
+    },
+    {
+      "question": "公司的福利体系包括哪些方面？",
+      "difficulty": "medium",
+      "answer_len": 2973,
+      "has_context": false
+    },
+    {
+      "question": "员工晋升的双通道是什么？晋升条件有哪些？",
+      "difficulty": "medium",
+      "answer_len": 2727,
+      "has_context": true
+    },
+    {
+      "question": "员工对考核结果有异议怎么办？",
+      "difficulty": "medium",
+      "answer_len": 1610,
+      "has_context": false
+    },
+    {
+      "question": "公司的保密义务有哪些具体要求？",
+      "difficulty": "medium",
+      "answer_len": 2432,
+      "has_context": false
+    },
+    {
+      "question": "如何诊断和处理数据库死锁？",
+      "difficulty": "medium",
+      "answer_len": 1797,
+      "has_context": false
+    },
+    {
+      "question": "当服务宕机时，应该按什么步骤恢复？",
+      "difficulty": "medium",
+      "answer_len": 3000,
+      "has_context": true
+    },
+    {
+      "question": "网络故障排查时可以使用哪些工具？各有什么作用？",
+      "difficulty": "medium",
+      "answer_len": 3000,
+      "has_context": true
+    },
+    {
+      "question": "系统监控工具有哪些？分别有什么特点？",
+      "difficulty": "medium",
+      "answer_len": 3000,
+      "has_context": true
+    },
+    {
+      "question": "硬件故障有哪些检测方法和恢复措施？",
+      "difficulty": "medium",
+      "answer_len": 3000,
+      "has_context": true
+    },
+    {
+      "question": "高级工程师的年薪大概在什么范围？",
+      "difficulty": "multi_hop",
+      "answer_len": 1291,
+      "has_context": false
+    },
+    {
+      "question": "如果一台服务器 CPU 长时间 100% 导致服务无法响应，最可能的原因有哪些？应该从哪些维度排查？",
+      "difficulty": "multi_hop",
+      "answer_len": 3000,
+      "has_context": true
+    },
+    {
+      "question": "日志分析工具有哪些？如果系统出现故障，应该优先使用哪个工具来快速定位问题？",
+      "difficulty": "multi_hop",
+      "answer_len": 2953,
+      "has_context": true
+    },
+    {
+      "question": "应急响应团队的组织架构是怎样的？各个层级的职责分别是什么？",
+      "difficulty": "multi_hop",
+      "answer_len": 2808,
+      "has_context": true
+    },
+    {
+      "question": "发生重大故障时，应该按照什么流程进行升级和通报？",
+      "difficulty": "multi_hop",
+      "answer_len": 3000,
+      "has_context": false
+    },
+    {
+      "question": "如何保证故障处理手册的内容准确性和时效性？",
+      "difficulty": "multi_hop",
+      "answer_len": 3000,
+      "has_context": false
+    }
+  ]
+}

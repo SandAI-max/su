@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Environment
+.env
+
+# Data
+data/chroma_db/
+data/postgres/
+
+# Logs
+logs/
+
+# IDE
+.idea/
+.vscode/
+.codeartsdoer/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# Runtime data
+data/mysql/
+data/redis/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
